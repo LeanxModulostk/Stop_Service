@@ -6,7 +6,7 @@ A module that stops logging, tracing and telemetry services on Android at boot, 
 
 ## Features
 
-- Stops the services in an editable list (57 by default: `logd`, `tombstoned`, `statsd`, `traced`, `dumpstate`, `thermal-engine`, OPlus/Xiaomi telemetry services, etc.).
+- Stops the services in an editable list (50 by default: `logd`, `tombstoned`, `statsd`, `traced`, `dumpstate`, OPlus/Xiaomi telemetry services, etc.).
 - Applies the list automatically ~60 seconds after boot.
 - WebUI to edit the list, stop the services on demand and check the status. It has an English / Spanish switch (flag button, top right).
 - The list is stored outside the module folder, so your changes survive module updates.

@@ -33,5 +33,5 @@ cp $MODPATH/webroot/modulostk.png /storage/emulated/0/Android/media/.modulostk.p
 cp $MODPATH/webroot/lean.png /storage/emulated/0/Android/media/.lean.png
 mkdir -p /data/adb/stopservices
 [ -f /data/adb/stopservices/services.list ] || cp $MODPATH/other/services.default /data/adb/stopservices/services.list
-chmod -R 777 $MODPATH
+set_perm_recursive 0 0 0755 0644
 )>/dev/null 2>&1
